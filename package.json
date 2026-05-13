@@ -1,0 +1,15 @@
+{
+  "name": "app-contador-electron",
+  "version": "1.0.0",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron ."
+  },
+  "keywords": [],
+  "author": "Diogo Souza",
+  "license": "ISC",
+  "description": "",
+  "devDependencies": {
+    "electron": "^41.5.2"
+  }
+}

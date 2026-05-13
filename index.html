@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Contador Simples</title>
+</head>
+<body>
+    <h1>Contador simples em HTML, CSS e JavaScript</h1>
+
+    <h3 id="numero">0</h3>
+
+    <button onclick="atualizarNumero(-1)">Diminuir número</button>
+    <button onclick="atualizarNumero(1)">Aumentar número</button>
+
+
+    <script>
+
+        let numero = 0;
+
+        // function diminuirNumero(valor) {
+        //     numero += valor;
+        //     atualizarNumero();
+        // }
+
+        // function aumentarNumero(valor) {
+        //     numero += valor;
+        //     atualizarNumero();
+        // }
+
+        function atualizarNumero(valor) {
+            numero += valor;
+            document.getElementById("numero").textContent = "Atualizando número: " + numero;
+        }
+
+    </script>
+
+
+</body>
+</html>
